@@ -1,0 +1,6 @@
+{
+  "name": "BD Visa Tracker",
+  "description": "A modern, high-fidelity tracking application for Bangladeshi visa applicants, featuring timeline tracking, statistics, agency directory, document management, and admin updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
